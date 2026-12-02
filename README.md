@@ -2,7 +2,7 @@
 
 A 90-minute, hands-on training module for developers who are starting to build with AI coding agents. It teaches one practice: keep every design decision, rule and number on a board that mirrors the code, have the agent read it before it builds, and check its work against the board before the session ends.
 
-The practice works with any coding agent (Claude Code, Codex, Antigravity and others). The lab uses [Flowboard](https://github.com/kashihashi95/flowboard), a free browser whiteboard whose boards save as plain Markdown that an agent can read and edit.
+The practice works with any coding agent (Claude Code, Codex, Antigravity and others). The lab uses [Flowboard](https://github.com/kashihashi95/flowboard), a browser whiteboard whose boards save as plain Markdown that an agent can read and edit. Flowboard is free for personal and other noncommercial use under its own license ([PolyForm Noncommercial 1.0.0](https://github.com/kashihashi95/flowboard/blob/main/LICENSE)); the practice itself works with any board tool that has a text export.
 
 ## What you'll be able to do
 

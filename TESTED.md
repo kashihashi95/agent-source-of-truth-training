@@ -7,7 +7,7 @@ Run on 2026-11-19, Windows 11, Node.js v24.16.0. Nothing here was run on Node 18
 | Starter tests | `cd lab/starter && npm test` | 7 tests, 7 pass, 0 fail |
 | Starter runs | `cd lab/starter && npm start` | Prints 5 ticks. Tick 5: food 25, wood 20, raw meat 10, smoked meat 0, hungry 0 |
 | Seeded-drift tests | `cd lab/seeded-drift && npm test` (also `node --test`) | 10 tests, 10 pass, 0 fail. Passing is intended: the drift is invisible to the agent's own tests. |
-| Board opens in Flowboard | Flowboard's own parser, `parseFlowboardMarkdown` from `src/mdformat.ts` in [kashihashi95/flowboard](https://github.com/kashihashi95/flowboard) at commit `6e461ab`, bundled for Node with esbuild 0.24.0, run on `lab/starter/board/village-design.md` | Title "Village design". 10 shapes, 5 sections, 8 connectors, 0 warnings (no skipped lines) |
+| Board opens in Flowboard | Flowboard's own parser, `parseFlowboardMarkdown` from `src/mdformat.ts` in [kashihashi95/flowboard](https://github.com/kashihashi95/flowboard) at commit `e1446f9` (rerun 2026-12-02), bundled for Node with esbuild 0.24.0, run on `lab/starter/board/village-design.md` | Title "Village design". 10 shapes, 5 sections, 8 connectors, 0 warnings (no skipped lines) |
 | Seeded drift has exactly three problems | A Node script outside this repo checks 11 facts from the board against a build (listed below). Run on `lab/seeded-drift`, then on a copy with the three fixes from the answer key. | Seeded drift: 3 of 11 fail, and they are the three planted problems. Fixed copy: 0 of 11 fail. |
 | Answer key line numbers | `grep -n` on the seeded build and the board | Match the lines in [lab/answer-key.md](lab/answer-key.md) |
 
